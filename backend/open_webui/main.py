@@ -87,6 +87,7 @@ from open_webui.routers import (
     auths,
     channels,
     chats,
+    chat_bookmarks,
     notes,
     folders,
     configs,
@@ -1423,6 +1424,7 @@ app.include_router(users.router, prefix='/api/v1/users', tags=['users'])
 
 app.include_router(channels.router, prefix='/api/v1/channels', tags=['channels'])
 app.include_router(chats.router, prefix='/api/v1/chats', tags=['chats'])
+app.include_router(chat_bookmarks.router, prefix='/api/v1/chats/bookmarks', tags=['chat-bookmarks'])
 app.include_router(notes.router, prefix='/api/v1/notes', tags=['notes'])
 
 
